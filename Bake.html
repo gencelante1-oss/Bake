@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Treats &amp; Bake — Freshly Baked Happiness Daily</title>
+  <meta name="description" content="Treats & Bake — Handcrafted cookies, cupcakes, cakes and seasonal treats. Freshly baked happiness daily. Pickup & local delivery available." />
+  <link rel="stylesheet" href="Bake.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- para sa mobile -->
+  <meta name="theme-color" content="#111010">
+  <!-- data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Bakery",
+    "name":"Treats & Bake",
+    "description":"Handcrafted cookies, cupcakes, cakes and seasonal treats. Freshly Baked Happiness Daily.",
+    "telephone":"09918416528",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"1431 ST KUMINTANG STI BAKE ST",
+      "addressLocality":"Your City",
+      "addressRegion":"Your Region",
+      "postalCode":"0000",
+      "addressCountry":"PH"
+    },
+    "openingHours":"Mo-Sa 08:00-18:00"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skid for da keyboard warriors -->
+  <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:auto;overflow:hidden">Skip to main content</a>
+
+  <!-- NAV -->
+  <header class="site-header" role="banner">
+    <div class="nav-inner container-lg" role="navigation" aria-label="Primary">
+      <a class="brand" href="#home">
+        <img src="Logo.png" alt="Treats &amp; Bake logo" class="brand-img" width="52" height="52">
+        <div>
+          <span class="brand-text">Treats &amp; Bake</span>
+          <span class="brand-sub">Freshly Baked Happiness Daily</span>
+        </div>
+      </a>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main menu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#bestsellers" class="nav-link">Best sellers</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- HERO -->
+    <section id="home" class="hero" role="region" aria-label="Hero">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content container-lg">
+        <p class="kicker">Premium Patisserie</p>
+        <h1 class="title">Treats &amp; Bake</h1>
+        <p class="subtitle">Indulgent desserts and artisan pastries — handcrafted daily with the finest ingredients.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn">See Menu</a>
+          <a href="#contact" class="btn btn-ghost">Order / Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section menu-section" aria-label="Menu">
+      <div class="container-lg">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-lead">Carefully baked, thoughtfully crafted — browse our categories and signature items below.</p>
+
+        <!-- (cards) -->
+        <div class="gallery reveal" aria-hidden="false">
+          <div class="container-cards" role="list">
+            <article class="card" role="listitem">
+              <img src="cookie.png" alt="Assorted Cookies" />
+              <div class="card-label">Cookies</div>
+            </article>
+            <article class="card" role="listitem">
+              <img src="Choco Cupcake.png" alt="Chocolate Cupcakes" />
+              <div class="card-label">Cupcakes &amp; Muffins</div>
+            </article>
+            <article class="card" role="listitem">
+              <img src="carrot.png" alt="Cakes and Loaves" />
+              <div class="card-label">Cakes &amp; Loaves</div>
+            </article>
+            <article class="card" role="listitem">
+              <img src="Cookie raisn.png" alt="Specialty Treats" />
+              <div class="card-label">Specialty Treats</div>
+            </article>
+            <article class="card" role="listitem">
+              <img src="Mac.png" alt="Macarons and More" />
+              <div class="card-label">Macarons &amp; More</div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Detailed menu grid -->
+        <div class="menu-grid">
+
+          <!-- Cookies category -->
+          <section class="menu-category reveal" aria-labelledby="cat-cookies">
+            <h3 id="cat-cookies">🍪 Cookies</h3>
+            <div class="items" role="list">
+              <article class="menu-item" role="listitem">
+                <img src="cookie.png" alt="Chocolate Chip Cookies">
+                <div class="info">
+                  <h4>Chocolate Chip Cookies</h4>
+                  <p>Soft and chewy with chunks of dark chocolate.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="Cookie raisn.png" alt="Oatmeal Raisin Cookies">
+                <div class="info">
+                  <h4>Oatmeal Raisin Cookies</h4>
+                  <p>Made with oats, raisins, and a hint of cinnamon.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="redcookie.png" alt="Red Velvet Crinkle Cookies">
+                <div class="info">
+                  <h4>Red Velvet Crinkle Cookies</h4>
+                  <p>Bright red cookies dusted with powdered sugar.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="short.png" alt="Salted Caramel Shortbread">
+                <div class="info">
+                  <h4>Salted Caramel Shortbread</h4>
+                  <p>Buttery base topped with caramel and a sprinkle of sea salt.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Cupcakes -->
+          <section class="menu-category reveal" aria-labelledby="cat-cupcakes">
+            <h3 id="cat-cupcakes">🧁 Cupcakes &amp; Muffins</h3>
+            <div class="items" role="list">
+              <article class="menu-item" role="listitem">
+                <img src="Vanilla.png" alt="Vanilla Bean Cupcakes">
+                <div class="info">
+                  <h4>Vanilla Bean Cupcakes</h4>
+                  <p>Topped with whipped buttercream frosting.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="Choco Cupcake.png" alt="Chocolate Fudge Cupcakes">
+                <div class="info">
+                  <h4>Chocolate Fudge Cupcakes</h4>
+                  <p>Rich chocolate flavor with creamy ganache filling.</p>
+                </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="blue berry.png" alt="Blueberry Streusel Muffins">
+                <div class="info">
+                  <h4>Blueberry Streusel Muffins</h4>
+                  <p>Moist muffins with a crunchy streusel top.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="Lemon.png" alt="Lemon Poppy Seed Muffins">
+                <div class="info">
+                  <h4>Lemon Poppy Seed Muffins</h4>
+                  <p>Zesty and fragrant with a light glaze.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Cakes -->
+          <section class="menu-category reveal" aria-labelledby="cat-cakes">
+            <h3 id="cat-cakes">🍰 Cakes &amp; Loaves</h3>
+            <div class="items" role="list">
+              <article class="menu-item" role="listitem">
+                <img src="carrot.png" alt="Classic Carrot Cake">
+                <div class="info">
+                  <h4>Classic Carrot Cake</h4>
+                  <p>Spiced layers with cream cheese frosting.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="walnut.png" alt="Banana Walnut Bread">
+                <div class="info">
+                  <h4>Banana Walnut Bread</h4>
+                  <p>Moist loaf with ripe bananas and toasted walnuts.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="canila.png" alt="Vanilla Sponge Cake">
+                <div class="info">
+                  <h4>Vanilla Sponge Cake</h4>
+                  <p>Light, fluffy base for any celebration.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="Lava.png" alt="Chocolate Lava Cake">
+                <div class="info">
+                  <h4>Chocolate Lava Cake</h4>
+                  <p>Individual cakes with molten chocolate centers.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Specialty -->
+          <section class="menu-category reveal" aria-labelledby="cat-specialty">
+            <h3 id="cat-specialty">🍫 Specialty Treats</h3>
+            <div class="items" role="list">
+              <article class="menu-item" role="listitem">
+                <img src="Bites.png" alt="Brownie Bites">
+                <div class="info">
+                  <h4>Brownie Bites</h4>
+                  <p>Fudgy chocolate squares dusted with cocoa powder.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="blond.png" alt="Blondies">
+                <div class="info">
+                  <h4>Blondies with White Chocolate Chips</h4>
+                  <p>Buttery caramel flavor with chewy texture.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="Mac.png" alt="Macarons">
+                <div class="info">
+                  <h4>Macarons</h4>
+                  <p>Colorful almond meringue cookies with assorted fillings.</p>
+                </div>
+              </article>
+
+              <article class="menu-item" role="listitem">
+                <img src="bar.png" alt="S'mores Bars">
+                <div class="info">
+                  <h4>S'mores Bars</h4>
+                  <p>Layers of graham crust, chocolate, and toasted marshmallow.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+        </div> <!-- menu-grid -->
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section id="bestsellers" class="section bestsellers-section" aria-label="Best sellers">
+      <div class="container-lg">
+        <h2 class="section-title">Best Sellers</h2>
+        <p class="section-lead">Our most-loved treats — handpicked by customers.</p>
+
+        <div class="bestseller-carousel" aria-roledescription="carousel" aria-label="Best sellers carousel">
+          <button class="carousel-btn prev" aria-label="Previous slide">&#10094;</button>
+
+          <div class="carousel-track" role="list">
+            <article class="b-item" role="listitem">
+              <img src="cookie.png" alt="Chocolate Chip Cookies">
+              <div class="b-info"><h4>Chocolate Chip Cookies</h4></div>
+            </article>
+
+            <article class="b-item" role="listitem">
+              <img src="redcookie.png" alt="Red Velvet Crinkles">
+              <div class="b-info"><h4>Red Velvet Crinkles</h4></div>
+            </article>
+
+            <article class="b-item" role="listitem">
+              <img src="Bites.png" alt="Brownie Bites">
+              <div class="b-info"><h4>Brownie Bites</h4></div>
+            </article>
+
+            <article class="b-item" role="listitem">
+              <img src="Mac.png" alt="Macarons">
+              <div class="b-info"><h4>Macarons</h4></div>
+            </article>
+
+            <article class="b-item" role="listitem">
+              <img src="bar.png" alt="S'mores Bars">
+              <div class="b-info"><h4>S'mores Bars</h4></div>
+            </article>
+          </div>
+
+          <button class="carousel-btn next" aria-label="Next slide">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section" aria-label="About">
+      <div class="container-lg">
+        <h2 class="section-title">About Treats &amp; Bake</h2>
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>At Treats and Bakess, every dessert is crafted with love, care, and a sprinkle of joy.</p>
+What started as a simple passion for baking has blossomed into a heartfelt mission—to spread happiness, one treat at a time. We believe that sweetness has the power to bring people together, brighten moments both big and small, and make everyday life a little more special.</p
+
+<p>Each treat we bake is made with quality ingredients, thoughtful craftsmanship, and a touch of artistry, ensuring that every bite is as warm and delightful as it tastes.</p>
+
+<p>From our kitchen to your heart—thank you for letting us be part of your sweetest moments.</p>
+            <ul>
+              <li>Daily bakes &amp; seasonal specials</li>
+              <li>Custom orders &amp; celebration cakes</li>
+              <li>Pickup &amp; local delivery</li>
+            </ul>
+          </div>
+          <div class="about-image">
+            <img src="ASD.png" alt="Bakery interior and display" width="720" height="480">
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- FAQ -->
+<section id="faq" class="section faq-section" aria-label="Frequently asked questions">
+  <div class="container-lg">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="section-lead">Got questions? We have answers. If something's missing, shoot us a message in Contact.</p>
+
+    <div class="faq-list" role="list">
+      <details class="faq-item" role="listitem" open>
+        <summary class="faq-question">Do you accept custom cake orders?</summary>
+        <div class="faq-answer">
+          <p>Yes — we accept custom orders for cakes, cupcakes, and pastries. Please contact us with your requirements at least 3–7 days in advance for large orders.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" role="listitem">
+        <summary class="faq-question">What are your payment options?</summary>
+        <div class="faq-answer">
+          <p>We accept cash on pickup, bank transfer, and GCash. For large custom orders we request a partial deposit.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" role="listitem">
+        <summary class="faq-question">Do you offer delivery?</summary>
+        <div class="faq-answer">
+          <p>Yes — we offer local delivery within nearby barangays. Delivery fees depend on distance and order size. Contact us for a quote.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" role="listitem">
+        <summary class="faq-question">How do I store my pastries?</summary>
+        <div class="faq-answer">
+          <p>Most items are best kept at room temperature for 1–2 days, or refrigerated for longer storage. Check specific items in the product modal for exact recommendations.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section" aria-label="Contact and order">
+      <div class="container-lg">
+        <h2 class="section-title">Contact &amp; Order</h2>
+        <div class="contact-grid reveal">
+          <form id="contactForm" class="contact-form" aria-label="Contact form">
+            <label>
+              <span class="kicker">Name</span>
+              <input type="text" name="name" required placeholder="Your name">
+            </label>
+
+            <label>
+              <span class="kicker">Email</span>
+              <input type="email" name="email" required placeholder="you@mail.com">
+            </label>
+
+            <label>
+              <span class="kicker">Message / Order</span>
+              <textarea name="message" rows="5" required placeholder="Tell us what you'd like..."></textarea>
+            </label>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+
+          <aside class="contact-info" aria-label="Contact information">
+            <h3>Visit &amp; Order</h3>
+            <address>
+              <strong>Address:</strong> 1431 ST KUMINTANG STI BAKE ST<br>
+              <strong>Phone:</strong> <a href="tel:+639918416528">0991 841 6528</a><br>
+              <strong>Open:</strong> Mon–Sat, 8am–6pm
+            </address>
+
+            <div class="socials" aria-label="Social links">
+  <a href="https://www.instagram.com/gyncil.etna/" target="_blank" aria-label="Instagram">Instagram</a> · 
+  <a href="https://www.facebook.com/profile.php?id=61579587481561" target="_blank" aria-label="Facebook">Facebook</a>
+</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <!-- location -->
+<section class="location">
+  <h2>📍 Find Us</h2>
+  <p>Visit or pick up your orders at our shop.</p>
+  <div class="map-container">
+   <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.1798299385177!2d121.0646665!3d13.7709325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd0543f39b74ff%3A0x5117f4029111d081!2sSTI%20College%20-%20Batangas!5e0!3m2!1sen!2sph!4v1706852680000!5m2!1sen!2sph" 
+  width="100%" 
+  height="100%" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container-lg">
+      <div class="footer-inner">
+        <div>© <span id="year"></span> Treats &amp; Bake</div>
+        <nav aria-label="Footer">
+          <a href="#menu">Menu</a> · <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- script -->
+  <script src="Bake.js" defer></script>
+</body>
+</html>
